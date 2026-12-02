@@ -1,0 +1,13 @@
+{
+  "name": "astack-sdd-marketplace",
+  "owner": {
+    "name": "Astack SDD maintainers"
+  },
+  "plugins": [
+    {
+      "name": "astack-sdd",
+      "source": "./plugins/astack-sdd",
+      "description": "Five manually invoked skills for spec-driven software engineering."
+    }
+  ]
+}
